@@ -223,3 +223,4 @@ source,material,materialType,weight,weightUnit,sellPrice,buybackPrice,currency,r
 "sampoernagold","gold","unknown",1,"gr",2333000,2195000,"IDR","2026-12-30",""
 "sampoernagold","gold","unknown",1,"gr",2331000,2188000,"IDR","2026-12-31",""
 "sampoernagold","gold","unknown",1,"gr",2346000,2218000,"IDR","2027-01-01",""
+"sampoernagold","gold","unknown",1,"gr",2346000,2218000,"IDR","2027-01-02",""
